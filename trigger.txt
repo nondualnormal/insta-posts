@@ -1,1 +1,1 @@
-Wecker-Trigger 2026-12-14 09:44:44 CET
+trigger 2026-12-15T09:17:45Z wecker
